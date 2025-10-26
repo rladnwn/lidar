@@ -61,3 +61,11 @@ if __name__ == '__main__':
         lidar_subscriber()
     except rospy.ROSInterruptException:
         pass
+
+
+if __name__ == '__main__':
+    try:
+        lidar_subscriber()
+    except rospy.ROSInterruptException:
+        pass
+
